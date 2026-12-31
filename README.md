@@ -26,24 +26,7 @@
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    OML[OpenML API] --> Ingest[Async ingestion<br/>openml_fetch_async + loader_async]
-    Ingest --> LDB[(LadybugDB<br/>graph + vector index)]
-
-    subgraph "Agent loop"
-      direction LR
-      Q[User query] --> Orch[Claude Agent SDK<br/>orchestrator]
-      Orch -.->|graph_query| LDB
-      Orch -.->|semantic_search| LDB
-      Orch -.->|aggregate_measures| LDB
-      LDB -.-> Orch
-      Orch --> Ans[Cited answer]
-    end
-
-    Ans --> Judge[LLM judge<br/>haiku-4-5]
-    Judge --> Score[grounding / reasoning /<br/>completeness]
-```
+![Agentic Kimble's architecture. Ingestion, run once: the OpenML API feeds async ingestion into LadybugDB, one embedded store holding a property graph and a vector index. Answering, for each query: a Claude Agent SDK orchestrator picks among three tools, graph query, semantic search and aggregate measures, all reading the same store, and returns a cited answer. An LLM judge scores grounding, reasoning and completeness.](images/architecture.svg)
 
 LadybugDB is the community continuation of Kùzu following Apple's acqui-hire in early 2025. All three agent tools -- graph query, semantic search, and aggregate measures -- operate against a single embedded LadybugDB instance. The `VECTOR` extension provides the native HNSW index on dimension-node descriptions; ChromaDB is not used.
 
@@ -57,14 +40,7 @@ Most RAG systems treat the knowledge base as a flat bag of document chunks, rely
 
 The model is deliberately snowflaked rather than pure star. `AlgorithmFamily` is an outrigger sub-dimension hung off `Algorithm` (`(Algorithm)-[:BELONGS_TO_FAMILY]->(AlgorithmFamily)`), nine families with their own description embeddings. That extra hop is exactly what makes "which algorithm *family* works best on imbalanced data" a clean aggregation over a dimension attribute rather than a brittle string match, and it is the kind of trade-off (normalised outrigger vs denormalised star) that flat-table RAG cannot express. `Date` is a conformed date dimension on a `YYYYMMDD` integer key (`(Run)-[:RUN_ON_DATE]->(Date)`), so run volume over time is a dimension join, not date arithmetic on the fact node.
 
-```mermaid
-flowchart LR
-    AF[AlgorithmFamily<br/>outrigger] --> A[Algorithm<br/>dim]
-    A --> R((Run<br/>fact))
-    D[Dataset<br/>dim] --> R
-    T[Task<br/>dim] --> R
-    DT[Date<br/>dim] --> R
-```
+![The Kimball model in Agentic Kimble. Run is the fact node, recording accuracy, runtime and configuration. Algorithm, Dataset, Task and Date are dimension nodes around it, and Date is conformed. AlgorithmFamily is an outrigger sub-dimension reached from Algorithm, holding nine families.](images/kimball-model.svg)
 
 ---
 
