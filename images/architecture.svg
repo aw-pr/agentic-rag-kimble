@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-label="Agentic Kimble's architecture. Ingestion, run once: the OpenML API feeds async ingestion into LadybugDB, one embedded store holding a property graph and a vector index. Answering, for each query: a Claude Agent SDK orchestrator picks among three tools, graph query, semantic search and aggregate measures, all reading the same store, and returns a cited answer. An LLM judge scores grounding, reasoning and completeness." font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs><marker id="head-5cc8ea" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9 5 L0 9.2 z" fill="#5cc8ea"/></marker><marker id="head-63e99a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9 5 L0 9.2 z" fill="#63e99a"/></marker><marker id="head-7f8ea3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9 5 L0 9.2 z" fill="#7f8ea3"/></marker><marker id="head-b3b8ff" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9 5 L0 9.2 z" fill="#b3b8ff"/></marker><marker id="head-f2c776" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9 5 L0 9.2 z" fill="#f2c776"/></marker></defs>
+<rect x="1" y="1" width="1278" height="538" rx="18" fill="#0f1722" stroke="#24344b"/>
+<text x="40" y="62" font-size="12.5" font-weight="700" fill="#93a3b8" text-anchor="start" letter-spacing="1.6">INGEST · ONCE</text>
+<rect x="40" y="86" width="180" height="92" rx="12" fill="#172335" stroke="#7f8ea3" stroke-width="2"/>
+<text x="130.0" y="129.0" font-size="22" font-weight="700" fill="#e6edf6" text-anchor="middle">OpenML API</text>
+<text x="130.0" y="154.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">171,250 runs</text>
+<rect x="280" y="86" width="220" height="92" rx="12" fill="#172335" stroke="#7f8ea3" stroke-width="2"/>
+<text x="390.0" y="129.0" font-size="22" font-weight="700" fill="#e6edf6" text-anchor="middle">Async ingestion</text>
+<text x="390.0" y="154.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">fetch, then load</text>
+<rect x="560" y="76" width="280" height="112" rx="12" fill="#172335" stroke="#63e99a" stroke-width="2"/>
+<text x="700.0" y="118.0" font-size="22" font-weight="700" fill="#63e99a" text-anchor="middle">LadybugDB</text>
+<text x="700.0" y="143.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">property graph + vector index</text>
+<text x="700.0" y="165.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">one embedded store</text>
+<polyline points="220,132 274,132" fill="none" stroke="#7f8ea3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-7f8ea3)"/>
+<polyline points="500,132 554,132" fill="none" stroke="#7f8ea3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-7f8ea3)"/>
+<rect x="430" y="258" width="160" height="40" rx="20" fill="#172335" stroke="#5cc8ea" stroke-width="1.5"/>
+<text x="510.0" y="283" font-size="14.5" fill="#e6edf6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">graph_query</text>
+<path d="M620,362 C620,333.0 510.0,333.0 510.0,304" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<path d="M510.0,258 C510.0,226.0 620,226.0 620,194" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<rect x="610" y="258" width="180" height="40" rx="20" fill="#172335" stroke="#5cc8ea" stroke-width="1.5"/>
+<text x="700.0" y="283" font-size="14.5" fill="#e6edf6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">semantic_search</text>
+<path d="M700,362 C700,333.0 700.0,333.0 700.0,304" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<path d="M700.0,258 C700.0,226.0 700,226.0 700,194" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<rect x="810" y="258" width="200" height="40" rx="20" fill="#172335" stroke="#5cc8ea" stroke-width="1.5"/>
+<text x="910.0" y="283" font-size="14.5" fill="#e6edf6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">aggregate_measures</text>
+<path d="M780,362 C780,333.0 910.0,333.0 910.0,304" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<path d="M910.0,258 C910.0,226.0 780,226.0 780,194" fill="none" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6" marker-end="url(#head-5cc8ea)"/>
+<text x="1030" y="283" font-size="12.5" font-weight="700" fill="#93a3b8" text-anchor="start" letter-spacing="1.6">THREE TOOLS, ONE STORE</text>
+<text x="40" y="338" font-size="12.5" font-weight="700" fill="#93a3b8" text-anchor="start" letter-spacing="1.6">ANSWER · EACH QUERY</text>
+<rect x="40" y="362" width="180" height="92" rx="12" fill="#172335" stroke="#b3b8ff" stroke-width="2"/>
+<text x="130.0" y="405.0" font-size="22" font-weight="700" fill="#b3b8ff" text-anchor="middle">Question</text>
+<text x="130.0" y="430.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">asked in plain words</text>
+<rect x="560" y="362" width="280" height="92" rx="12" fill="#172335" stroke="#5cc8ea" stroke-width="2"/>
+<text x="700.0" y="405.0" font-size="22" font-weight="700" fill="#5cc8ea" text-anchor="middle">Orchestrator</text>
+<text x="700.0" y="430.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">Claude Agent SDK picks the tool</text>
+<rect x="890" y="362" width="160" height="92" rx="12" fill="#172335" stroke="#63e99a" stroke-width="2"/>
+<text x="970.0" y="416.0" font-size="22" font-weight="700" fill="#63e99a" text-anchor="middle">Cited answer</text>
+<rect x="1100" y="362" width="140" height="92" rx="12" fill="#172335" stroke="#f2c776" stroke-width="2"/>
+<text x="1170.0" y="405.0" font-size="22" font-weight="700" fill="#f2c776" text-anchor="middle">LLM judge</text>
+<text x="1170.0" y="430.0" font-size="14" fill="#93a3b8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">haiku-4-5</text>
+<polyline points="220,408 554,408" fill="none" stroke="#b3b8ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-b3b8ff)"/>
+<polyline points="840,408 884,408" fill="none" stroke="#63e99a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-63e99a)"/>
+<polyline points="1050,408 1094,408" fill="none" stroke="#f2c776" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-f2c776)"/>
+<text x="1240" y="486" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="end">grounding · reasoning · completeness</text>
+<text x="390" y="398" font-size="14.5" font-weight="400" fill="#93a3b8" text-anchor="middle">routed to the tool that fits</text>
+</svg>

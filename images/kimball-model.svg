@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" role="img" aria-label="The Kimball model in Agentic Kimble. Run is the fact node, recording accuracy, runtime and configuration. Algorithm, Dataset, Task and Date are dimension nodes around it, and Date is conformed. AlgorithmFamily is an outrigger sub-dimension reached from Algorithm, holding nine families." font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect x="1" y="1" width="1278" height="498" rx="18" fill="#0f1722" stroke="#24344b"/>
+<line x1="490" y1="250" x2="540" y2="250" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="130" x2="660" y2="190" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round"/>
+<line x1="780" y1="250" x2="840" y2="250" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="310" x2="660" y2="370" stroke="#5cc8ea" stroke-width="2" stroke-linecap="round"/>
+<line x1="252" y1="250" x2="310" y2="250" stroke="#b3b8ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<rect x="540" y="190" width="240" height="120" rx="12" fill="#1c2638" stroke="#f2c776" stroke-width="2"/>
+<text x="660.0" y="236.0" font-size="22" font-weight="700" fill="#f2c776" text-anchor="middle">Run</text>
+<text x="660.0" y="261.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">the fact: what happened</text>
+<text x="660.0" y="283.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">accuracy · runtime · configuration</text>
+<rect x="310" y="204" width="180" height="92" rx="12" fill="#172335" stroke="#5cc8ea" stroke-width="2"/>
+<text x="400.0" y="247.0" font-size="22" font-weight="700" fill="#5cc8ea" text-anchor="middle">Algorithm</text>
+<text x="400.0" y="272.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">dimension</text>
+<rect x="560" y="44" width="200" height="86" rx="12" fill="#172335" stroke="#5cc8ea" stroke-width="2"/>
+<text x="660.0" y="84.0" font-size="22" font-weight="700" fill="#5cc8ea" text-anchor="middle">Dataset</text>
+<text x="660.0" y="109.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">dimension</text>
+<rect x="840" y="204" width="180" height="92" rx="12" fill="#172335" stroke="#5cc8ea" stroke-width="2"/>
+<text x="930.0" y="247.0" font-size="22" font-weight="700" fill="#5cc8ea" text-anchor="middle">Task</text>
+<text x="930.0" y="272.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">dimension</text>
+<rect x="560" y="370" width="200" height="86" rx="12" fill="#172335" stroke="#5cc8ea" stroke-width="2"/>
+<text x="660.0" y="410.0" font-size="22" font-weight="700" fill="#5cc8ea" text-anchor="middle">Date</text>
+<text x="660.0" y="435.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">conformed dimension</text>
+<rect x="40" y="204" width="212" height="92" rx="12" fill="#172335" stroke="#b3b8ff" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="146.0" y="247.0" font-size="22" font-weight="700" fill="#b3b8ff" text-anchor="middle">AlgorithmFamily</text>
+<text x="146.0" y="272.0" font-size="15.5" font-weight="400" fill="#93a3b8" text-anchor="middle">outrigger · nine families</text>
+<text x="281" y="188" font-size="12.5" fill="#93a3b8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">BELONGS_TO_FAMILY</text>
+<circle cx="1066" cy="91" r="6" fill="#f2c776"/>
+<text x="1080" y="96" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">fact</text>
+<circle cx="1066" cy="119" r="6" fill="#5cc8ea"/>
+<text x="1080" y="124" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">dimension</text>
+<circle cx="1066" cy="147" r="6" fill="#b3b8ff"/>
+<text x="1080" y="152" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">outrigger, one hop further out</text>
+<text x="1066" y="226" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">Algorithm, Dataset, Task</text>
+<text x="1066" y="248" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">and the families carry</text>
+<text x="1066" y="270" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">description embeddings.</text>
+<text x="1066" y="396" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">Questions about a family</text>
+<text x="1066" y="418" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">aggregate over a dimension</text>
+<text x="1066" y="440" font-size="15" font-weight="400" fill="#93a3b8" text-anchor="start">attribute, with no string match.</text>
+</svg>
